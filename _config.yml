@@ -1,0 +1,5 @@
+title: Template de qualificacao de leads com IA
+description: Workflow n8n e especificacao Make para qualificar leads com IA, SDR com IA e Funcionarios Digitais XMACNA.
+theme: jekyll-theme-minimal
+plugins:
+  - jekyll-seo-tag

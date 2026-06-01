@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Template de qualificacao de leads com IA | XMACNA</title>
+    <meta name="description" content="Workflow n8n e especificacao Make para qualificacao de leads com IA, SDR com IA e Funcionarios Digitais XMACNA.">
+    <link rel="canonical" href="https://xmacna.github.io/template-funcionario-digital-qualificacao-leads/">
+    <meta property="og:title" content="Template de qualificacao de leads com IA">
+    <meta property="og:description" content="Automacao segura para IA para vendas, agente de IA, SDR com IA e CRM com IA.">
+    <meta property="og:image" content="https://xmacna.github.io/kit-imagens-diretorios-xmacna/cards/ia-para-vendas-b2b-og.png">
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #080914;
+        --panel: #111528;
+        --line: #2a3155;
+        --text: #f7f8ff;
+        --muted: #bdc5dd;
+        --green: #a6f36f;
+        --cyan: #48d8ff;
+        --violet: #9a6bff;
+      }
+
+      * { box-sizing: border-box; }
+
+      body {
+        margin: 0;
+        font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        background:
+          linear-gradient(90deg, rgba(255,255,255,.04) 1px, transparent 1px) 0 0 / 72px 72px,
+          linear-gradient(180deg, rgba(255,255,255,.035) 1px, transparent 1px) 0 0 / 72px 72px,
+          radial-gradient(circle at 18% 12%, rgba(154,107,255,.3), transparent 28%),
+          radial-gradient(circle at 78% 18%, rgba(72,216,255,.22), transparent 30%),
+          var(--bg);
+        color: var(--text);
+      }
+
+      main {
+        max-width: 1120px;
+        margin: 0 auto;
+        padding: 56px 20px 72px;
+      }
+
+      .eyebrow {
+        color: var(--green);
+        font-size: 13px;
+        font-weight: 900;
+        letter-spacing: .08em;
+        text-transform: uppercase;
+      }
+
+      h1 {
+        max-width: 940px;
+        margin: 12px 0 18px;
+        font-size: clamp(38px, 7vw, 78px);
+        line-height: .95;
+      }
+
+      .lead {
+        max-width: 790px;
+        margin: 0 0 30px;
+        color: var(--muted);
+        font-size: 20px;
+        line-height: 1.55;
+      }
+
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin: 0 0 46px;
+      }
+
+      .button {
+        display: inline-flex;
+        align-items: center;
+        min-height: 42px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 10px 14px;
+        background: #151a31;
+        color: var(--text);
+        font-weight: 850;
+        text-decoration: none;
+      }
+
+      .button.primary {
+        border-color: transparent;
+        background: linear-gradient(135deg, var(--violet), var(--cyan));
+        color: #070910;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 16px;
+      }
+
+      .card {
+        min-height: 190px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 18px;
+        background: rgba(17,21,40,.86);
+      }
+
+      .card h2 {
+        margin: 0 0 10px;
+        font-size: 20px;
+      }
+
+      .card p {
+        margin: 0;
+        color: var(--muted);
+        line-height: 1.5;
+      }
+
+      code {
+        color: var(--green);
+        overflow-wrap: anywhere;
+      }
+
+      .tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 9px;
+        margin-top: 28px;
+      }
+
+      .tags span {
+        border: 1px solid rgba(255,255,255,.14);
+        border-radius: 999px;
+        padding: 8px 11px;
+        background: rgba(255,255,255,.07);
+        color: var(--muted);
+        font-size: 13px;
+        font-weight: 800;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="eyebrow">XMACNA | Funcionarios Digitais com IA</div>
+      <h1>Template de qualificacao de leads com IA</h1>
+      <p class="lead">Workflow n8n e especificacao Make para capturar, pontuar e rotear leads usando IA para vendas, agente de IA, SDR com IA, automacao com IA e CRM com IA.</p>
+      <div class="actions">
+        <a class="button primary" href="n8n/lead-qualification.workflow.json">Workflow n8n</a>
+        <a class="button" href="make/lead-qualification.scenario-spec.json">Spec Make</a>
+        <a class="button" href="schemas/lead-qualification-output.schema.json">Schema de saida</a>
+        <a class="button" href="docs/template-submission-pack.md">Submission pack</a>
+      </div>
+
+      <section class="grid" aria-label="Conteudo do pacote">
+        <article class="card">
+          <h2>Sem credenciais</h2>
+          <p>O pacote roda com dados de exemplo e nao aciona sistemas externos. A producao exige configuracao propria.</p>
+        </article>
+        <article class="card">
+          <h2>Score de fit</h2>
+          <p>Dor, volume, urgencia e CRM viram `fit_score`, `roi_signal` e proximo passo comercial.</p>
+        </article>
+        <article class="card">
+          <h2>Pronto para diretorios</h2>
+          <p>Inclui copy de submissao, keywords, links canonicos e fontes oficiais consultadas.</p>
+        </article>
+        <article class="card">
+          <h2>Base para marketplaces</h2>
+          <p>n8n importavel e Make documentado como especificacao segura para montagem e compartilhamento.</p>
+        </article>
+      </section>
+
+      <div class="tags">
+        <span>Funcionarios Digitais com IA</span>
+        <span>IA para vendas</span>
+        <span>agente de IA</span>
+        <span>SDR com IA</span>
+        <span>automacao com IA</span>
+        <span>CRM com IA</span>
+      </div>
+    </main>
+  </body>
+</html>
